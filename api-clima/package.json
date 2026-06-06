@@ -1,0 +1,19 @@
+{
+  "name": "api-agregadora-clima",
+  "version": "1.0.0",
+  "description": "API de Agregação de Dados Climáticos e Geográficos",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4"
+  }
+}
